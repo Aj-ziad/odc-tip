@@ -1,0 +1,56 @@
+body{
+    background: #bfd309;
+}
+
+.container{
+    display: flex;
+    
+
+    height: 100vh;
+    width: 100vw;
+    margin: 150px;
+    
+    
+    
+}
+ul li a:active{
+   color: blue;
+}
+.line{
+    border-bottom: 2px dotted purple;
+}
+h1{
+    
+    color: rgb(75, 1, 145);
+}
+h4{
+    color: rgb(75, 1, 145);
+
+}
+p{
+    color: rgb(92, 2, 175);
+}
+
+.left{
+    display: flex;
+    justify-content: center;
+    width: 30%;
+}
+.left ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 50px;
+    list-style: none;
+}
+
+.left ul li{
+    background-color: white;
+    padding: 10px;
+    border-right: 20px solid black;
+}
+
+.left ul li a{
+    font-weight: bold;
+    text-decoration: none;
+}
